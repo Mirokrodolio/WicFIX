@@ -1,0 +1,35 @@
+// WicFix resources: default wicfix.ini (written when missing) and the DLL version info.
+#include <winver.h>
+
+INI_EN RCDATA "wicfix.ini"
+INI_DE RCDATA "wicfix_de.ini"
+// mission runtime (Python 2.4 source), see mission.c
+WF_RT RCDATA "py/wf_rt.py"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,3,4,0
+ PRODUCTVERSION 2,3,4,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_DLL
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "WicFix (community fix)"
+            VALUE "FileDescription", "WicFix - fixes, menu and custom missions for World in Conflict (version.dll proxy)"
+            VALUE "FileVersion", "2.3.4"
+            VALUE "InternalName", "wicfix"
+            VALUE "OriginalFilename", "version.dll"
+            VALUE "ProductName", "WicFix"
+            VALUE "ProductVersion", "2.3.4"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
